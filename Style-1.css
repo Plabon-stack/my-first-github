@@ -1,0 +1,10 @@
+* {
+    background-color: wheat;
+}
+div {
+    background-color: white;
+    height: 500px;
+    width: 500px;
+    margin: 50%;
+    border-radius: 20px;
+}
